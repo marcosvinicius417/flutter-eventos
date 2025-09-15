@@ -1,4 +1,4 @@
-# Flutter Teste Plathanus
+# Flutter Teste Gerenciador de Eventos
 
 ## Descrição
 
